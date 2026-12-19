@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1830">
+  <meta name="description" content="MIFTA HOTSPOT CLOUD - Cloud and Local WiFi Hotspot Management">
+  <title>MIFTA HOTSPOT CLOUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">M</div>
+      <div>
+        <h2>MIFTA</h2>
+        <small>HOTSPOT CLOUD</small>
+      </div>
+    </div>
+
+    <nav>
+      <a class="active" href="#dashboard">Dashboard</a>
+      <a href="#routers">Routers</a>
+      <a href="#vouchers">Vouchers</a>
+      <a href="#packages">Packages</a>
+      <a href="#resellers">Resellers</a>
+      <a href="#customers">Customers</a>
+      <a href="#reports">Reports</a>
+      <a href="#settings">Settings</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      Cloud + Local Management
+      <p>Version 0.1 MVP</p>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">CONTROL CENTER</p>
+        <h1>Dashboard</h1>
+        <p class="subtitle">
+          Welcome to MIFTA HOTSPOT CLOUD
+        </p>
+      </div>
+
+      <div class="admin">
+        <span class="status-dot"></span>
+        System Preview
+      </div>
+    </header>
+
+    <section class="stats">
+
+      <article class="stat-card">
+        <div class="stat-icon">📡</div>
+        <p>Total Routers</p>
+        <h2 id="totalRouters">0</h2>
+        <small>Registered devices</small>
+      </article>
+
+      <article class="stat-card">
+        <div class="stat-icon">🟢</div>
+        <p>Online Routers</p>
+        <h2 id="onlineRouters">0</h2>
+        <small>Active network devices</small>
+      </article>
+
+      <article class="stat-card">
+        <div class="stat-icon">👥</div>
+        <p>Active Sessions</p>
+        <h2 id="activeSessions">0</h2>
+        <small>Connected hotspot users</small>
+      </article>
+
+      <article class="stat-card">
+        <div class="stat-icon">🎟️</div>
+        <p>Unused Vouchers</p>
+        <h2 id="unusedVouchers">0</h2>
+        <small>Available vouchers</small>
+      </article>
+
+    </section>
+
+    <section class="panel" id="routers">
+      <div class="panel-header">
+        <div>
+          <h2>Router Management</h2>
+          <p class="subtitle">
+            Manage your connected hotspot routers
+          </p>
+        </div>
+
+        <button onclick="showRouterMessage()">
+          + Add Router
+        </button>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-icon">📶</div>
+        <h3>No Router Connected</h3>
+        <p>
+          Register your first router to start managing
+          your hotspot network.
+        </p>
+      </div>
+    </section>
+
+    <section class="panel" id="vouchers">
+      <div class="panel-header">
+        <div>
+          <h2>Voucher Management</h2>
+          <p class="subtitle">
+            Create and manage WiFi access vouchers
+          </p>
+        </div>
+
+        <button onclick="showVoucherMessage()">
+          + Create Voucher
+        </button>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-icon">🎫</div>
+        <h3>No Voucher Created</h3>
+        <p>
+          Voucher creation and authentication
+          will be connected in a future version.
+        </p>
+      </div>
+    </section>
+
+    <section class="panel" id="resellers">
+      <div class="panel-header">
+        <div>
+          <h2>Reseller Management</h2>
+          <p class="subtitle">
+            Manage ISP partners and reseller accounts
+          </p>
+        </div>
+      </div>
+
+      <div class="empty-state">
+        <h3>Reseller System</h3>
+        <p>Coming in the next development phase.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>MIFTA HOTSPOT CLOUD</p>
+      <small>
+        Independent Hotspot Management Platform
+      </small>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

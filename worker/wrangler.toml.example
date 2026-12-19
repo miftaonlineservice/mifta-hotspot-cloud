@@ -1,0 +1,12 @@
+
+name = "mifta-hotspot-cloud-api"
+main = "src/index.js"
+compatibility_date = "2026-12-19"
+
+[vars]
+APP_NAME = "MIFTA HOTSPOT CLOUD"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mifta-hotspot-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
